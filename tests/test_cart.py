@@ -1,6 +1,6 @@
 def cart_total(items):
     if not items:
-        return 0
+        return None
     return sum(items)
 
 
